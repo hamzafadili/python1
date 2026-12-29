@@ -1,6 +1,6 @@
 prix=float(input("le prix:"))
 heure=int(input("heure :"))
-prixAPayer=1
+prixAPayer=None
 if(heure>=0 and heure<=23):
      if(heure>=20 or heure<6):
           prixAPayer=prix*1.5
